@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://jquery.com"></script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </nav>
+
+  <div class="container">
+    <h1>Namratha</h1>
+    <p><strong>Email:</strong> aarav.sharma@example.com | <strong>Phone:</strong> +91 98765 43210</p>
+
+    <h2>Career Objective</h2>
+    <p>Seeking an entry-level software engineering role to apply web development and problem-solving skills.</p>
+
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.E. in Computer Science</strong> – VTU, Bengaluru (2022–2026) – CGPA: 8.8</li>
+      <li><strong>Class XII (PUC)</strong> – National Public School (2022) – 92%</li>
+    </ul>
+
+    <h2>Technical Skills</h2>
+    <ul id="skills-list">
+      <li>HTML5, CSS3, JavaScript, jQuery</li>
+      <li>PHP & MySQL</li>
+      <li>Python & Java</li>
+    </ul>
+
+    <button id="toggle-skills">Toggle Skills</button>
+    <button onclick="window.print()">Print Resume</button>
+  </div>
+
+  <script>
+    $(document).ready(function() {
+      $("#toggle-skills").click(function() {
+        $("#skills-list").slideToggle();
+      });
+    });
+  </script>
+</body>
+
+
+
+</html>
+
